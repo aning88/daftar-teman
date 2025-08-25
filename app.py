@@ -5,10 +5,10 @@ app = Flask(__name__)
 
 # Konfigurasi koneksi MariaDB/MySQL
 db_config = {
-    "host": "10.109.102.11",      # ganti sesuai server DB kamu
-    "user": "root",           # username MariaDB/MySQL
-    "password": "pc-lab-2",   # password user DB
-    "database": "friends_db"  # nama database
+    "host": "",      # ganti sesuai server DB kamu
+    "user": "",           # username MariaDB/MySQL
+    "password": "",   # password user DB
+    "database": ""  # nama database
 }
 
 # Fungsi koneksi
