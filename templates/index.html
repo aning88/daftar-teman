@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daftar Teman</title>
+</head>
+<body>
+    <h1>Daftar Teman</h1>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Nama</th>
+            <th>Umur</th>
+        </tr>
+        {% for friend in friends %}
+        <tr>
+            <td>{{ friend[1] }}</td>
+            <td>{{ friend[2] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="{{ url_for('add') }}">Tambah Teman</a>
+</body>
+</html>
